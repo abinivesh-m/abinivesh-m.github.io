@@ -32,6 +32,16 @@ window.CONFIG = {
       image: "media/screenshot-skillnexus.png"
     },
     {
+      id: "edge6g",
+      title: "edge6g",
+      tagline: "6G PHY Benchmarking on Consumer GPUs",
+      award: "Apache-2.0 · NVIDIA 6G Developer Program",
+      desc: "Open-source toolkit measuring what 6G physical-layer simulation actually costs on a laptop GPU: NMSE, latency, and peak VRAM in one row. CUDA graphs cut estimator latency ~2.5–3×, fp16 halves peak memory, 3GPP CDL-A…E channels via NVIDIA Sionna.",
+      tech: ["Python", "PyTorch", "CUDA Graphs", "ONNX Runtime", "NVIDIA Sionna", "Docker", "GitHub Actions"],
+      github: "https://github.com/abinivesh-m/edge6g",
+      image: "media/screenshot-edge6g.png"
+    },
+    {
       id: "nexus-shield",
       title: "NexusShield",
       tagline: "AI Scam Detection Engine",
