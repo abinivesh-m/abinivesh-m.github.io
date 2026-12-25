@@ -2,550 +2,183 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abinivesh M — Software Development Engineer | AI Product Engineer | Resume</title>
-  <meta name="description" content="Resume of Abinivesh M — Software Development Engineer | AI Product Engineer | Backend & Intelligent Systems. 9.1 CGPA at SKCET, 3x Hackathon Winner, 2x IIT Finalist, HackerRank Campus Crew Leader.">
-  <meta name="keywords" content="Abinivesh M, Software Development Engineer, SDE, AI Product Engineer, Backend Systems, Python, FastAPI, SQL, PostgreSQL, SQLite, DynamoDB, Docker, AWS Lambda, Amazon Bedrock, Groq, Google Gemini API, OpenCV, YOLOv8, MediaPipe, pytest, GitHub Actions, CI/CD, SKCET, LeetCode">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abinivesh M | Software Engineering Internship, 2027</title>
   <meta name="author" content="Abinivesh M">
-  <meta name="robots" content="index, follow">
-
+  <meta name="description" content="Abinivesh M, Electronics and Communication Engineering student at SKCET. Software engineering projects in Python, AWS, databases and GPU benchmarking.">
   <style>
-    /* ==========================================================================
-       ATS-FRIENDLY CLEAN STANDALONE RESUME
-       - 100% Grounded, verifiable, recruiter-audited profile
-       - Strict single-column hierarchy for linear ATS parsing
-       - Impact-first bullets: every project line carries a verifiable proof point
-       - Compact A4 print stylesheet engineered for exact 1-page fit
-       ========================================================================== */
-    @page {
-      size: A4 portrait;
-      margin: 7mm 9mm 7mm 9mm;
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 8.5pt;
-      line-height: 1.28;
-      color: #111827;
-      background: #f1f5f9;
-      padding: 1.25rem 1rem;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .no-print-bar {
-      max-width: 800px;
-      margin: 0 auto 0.75rem auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .back-btn {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: #0f172a;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      padding: 0.35rem 0.8rem;
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 6px;
-      transition: all 0.2s ease;
-    }
-
-    .back-btn:hover {
-      background: #e2e8f0;
-      color: #000;
-    }
-
-    .print-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: #0f172a;
-      color: #ffffff;
-      padding: 0.4rem 0.95rem;
-      border-radius: 6px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      border: none;
-      cursor: pointer;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.15);
-      transition: all 0.2s ease;
-    }
-
-    .print-btn:hover {
-      background: #1e293b;
-      transform: translateY(-1px);
-    }
-
-    /* Main Resume Sheet */
-    .resume-sheet {
-      max-width: 800px;
-      margin: 0 auto;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 6px;
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
-      padding: 1.35rem 1.8rem 1.15rem 1.8rem;
-    }
-
-    /* Header Section */
-    header.resume-header {
-      text-align: center;
-      margin-bottom: 4px;
-    }
-
-    h1.applicant-name {
-      font-size: 15.5pt;
-      font-weight: 800;
+    @page { size: A4 portrait; margin: 13mm; }
+    * { box-sizing: border-box; }
+    body, h1, h2, h3, p, ul { margin: 0; }
+    body { color: #151c25; font: 10.5pt/1.24 Arial, Helvetica, sans-serif; }
+    a { color: #164b72; text-underline-offset: .14em; text-decoration-thickness: .06em; }
+    .line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: .6em; }
+    h1 { color: #0f172a; font-size: 2.1em; line-height: 1.1; text-align: center; text-transform: uppercase; }
+    .target { font-weight: bold; color: #a24010; font-size: 1.08em; text-align: center; margin-top: 1.5pt; }
+    .contact { margin-top: 2.5pt; text-align: center; }
+    .contact a { display: inline-block; text-decoration: none; }
+    .contact + .contact { margin-top: 1pt; }
+    h2 {
+      font-size: 1.04em;
+      color: #152943;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: #0f172a;
-      line-height: 1.1;
+      border-bottom: .75pt solid #34475d;
+      margin: 9.5pt 0 4pt;
+      padding-bottom: 1.4pt;
+      break-after: avoid;
     }
-
-    .target-role {
-      font-size: 8.4pt;
-      font-weight: 700;
-      color: #ea580c;
-      margin-top: 1.5px;
-      letter-spacing: 0.2px;
+    h3 { font-size: 1.01em; color: #111d2a; }
+    .meta { font-weight: normal; color: #233b50; }
+    article { break-inside: avoid; }
+    article + article { margin-top: 6pt; }
+    ul { padding-left: 1.2em; }
+    li, section p { margin-top: 1.3pt; }
+    @media screen {
+      body { background: #eef2f5; padding: 1rem; font-size: 1rem; line-height: 1.42; }
+      main, nav { max-width: 58rem; margin: 0 auto; }
+      main { background: white; padding: clamp(1rem, 5vw, 3.5rem); box-shadow: 0 3px 16px #132e4212; }
+      nav { display: flex; align-items: center; gap: 1rem; padding-bottom: 1rem; }
+      nav button { margin-left: auto; padding: .6rem 1rem; background: #163a58; color: white;
+        border: 0; border-radius: .3rem; cursor: pointer; font: inherit; }
+      a:hover, a:focus-visible { text-decoration: underline; color: #083053; }
+      nav button:hover { background: #25567e; }
+      :focus-visible { outline: 3px solid #1e73aa; outline-offset: 3px; }
+      h2 { margin-top: 1.25rem; margin-bottom: .5rem; }
+      article + article { margin-top: .85rem; }
     }
-
-    .credential-tagline {
-      font-size: 7.8pt;
-      font-weight: 600;
-      color: #334155;
-      margin-top: 1.5px;
+    @media screen and (max-width: 43rem) {
+      body { padding: 0; }
+      nav { padding: .7rem 1rem; }
+      .line { flex-direction: column; }
+      .target { margin: .25rem 0 .6rem; text-wrap: balance; }
+      .contact { display: flex; flex-direction: column; gap: .15rem; }
+      .contact span { display: none; }
+      .contact a { overflow-wrap: anywhere; }
+      h3 .meta { font-size: .97em; }
+      .meta, .contact { font-size: .94rem; }
+      li + li { margin-top: .35rem; }
     }
-
-    .contact-info {
-      font-size: 7.9pt;
-      color: #475569;
-      margin-top: 2.5px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 5px;
-    }
-
-    .contact-info a {
-      color: #0f172a;
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .contact-info a:hover {
-      text-decoration: underline;
-    }
-
-    .sep {
-      color: #94a3b8;
-      user-select: none;
-    }
-
-    /* Standard ATS Section Headings */
-    h2.section-heading {
-      font-size: 9pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.65px;
-      color: #0f172a;
-      border-bottom: 1.2px solid #0f172a;
-      margin-top: 4.5px;
-      margin-bottom: 2px;
-      padding-bottom: 1px;
-    }
-
-    .entry {
-      margin-bottom: 2.5px;
-    }
-
-    .row-flex {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
-
-    .bold-title {
-      font-weight: 700;
-      color: #0f172a;
-    }
-
-    .italic-subtitle {
-      font-style: italic;
-      color: #334155;
-    }
-
-    .meta-date {
-      font-size: 7.9pt;
-      font-weight: 600;
-      color: #475569;
-      white-space: nowrap;
-    }
-
-    .sub-meta {
-      font-size: 7.9pt;
-      font-weight: 600;
-      color: #ea580c;
-      margin-top: 0.5px;
-    }
-
-    .sub-meta a {
-      color: #0f172a;
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .sub-meta a:hover {
-      text-decoration: underline;
-    }
-
-    .tech-pill-list {
-      font-family: 'SFMono-Regular', Consolas, "Liberation Mono", Menlo, monospace;
-      font-size: 7.4pt;
-      color: #475569;
-    }
-
-    ul.bullet-list {
-      margin-left: 13px;
-      margin-top: 1px;
-      margin-bottom: 1.5px;
-    }
-
-    ul.bullet-list li {
-      font-size: 8.2pt;
-      line-height: 1.28;
-      margin-bottom: 1px;
-      color: #1e293b;
-    }
-
-    /* Skills Key-Value Grid */
-    .skills-block {
-      width: 100%;
-      font-size: 8.2pt;
-      margin-top: 1px;
-    }
-
-    .skill-line {
-      display: flex;
-      margin-bottom: 1px;
-      line-height: 1.28;
-    }
-
-    .skill-type {
-      font-weight: 700;
-      width: 142px;
-      flex-shrink: 0;
-      color: #0f172a;
-    }
-
-    .skill-items {
-      flex: 1;
-      color: #334155;
-    }
-
-    /* Footer Metadata */
-    footer.resume-footer {
-      margin-top: 3px;
-      font-size: 7.2pt;
-      color: #64748b;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 0.5px solid #cbd5e1;
-      padding-top: 1.5px;
-    }
-
-    /* Print Optimization for Single-Page A4 Output */
     @media print {
-      body {
-        background: #ffffff !important;
-        padding: 0 !important;
-      }
-      .no-print-bar {
-        display: none !important;
-      }
-      .resume-sheet {
-        border: none !important;
-        box-shadow: none !important;
-        padding: 0 2px !important;
-        max-width: 100% !important;
-      }
-      a {
-        text-decoration: none !important;
-        color: inherit !important;
-      }
+      nav { display: none; }
     }
   </style>
 </head>
 <body>
+  <nav aria-label="Resume actions">
+    <a href="https://abinivesh-m.github.io/">Portfolio</a>
+    <button type="button" onclick="window.print()">Print / Save PDF</button>
+  </nav>
+  <main>
+    <h1>Abinivesh M</h1>
+    <p class="target">Software Engineering Internship | 2027</p>
+    <p class="contact">Coimbatore, India <span>|</span> <a href="tel:+917708463449">+91 77084 63449</a> <span>|</span> <a href="mailto:abinivesh.1203@gmail.com">abinivesh.1203@gmail.com</a></p>
+    <p class="contact"><a href="https://github.com/abinivesh-m">github.com/abinivesh-m</a> <span>|</span> <a href="https://www.linkedin.com/in/abinivesh-m-883052380/">linkedin.com/in/abinivesh-m-883052380</a> <span>|</span> <a href="https://abinivesh-m.github.io/">abinivesh-m.github.io</a></p>
 
-  <!-- Screen Navigation Bar (Hidden during Print/ATS PDF conversion) -->
-  <aside class="no-print-bar" aria-label="Resume Actions">
-    <a href="index.html" class="back-btn">&larr; Back to Portfolio</a>
-    <button type="button" onclick="window.print()" class="print-btn">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-      <span>Print / Save PDF (1-Page ATS)</span>
-    </button>
-  </aside>
-
-  <!-- Semantic ATS-Scannable Document Container -->
-  <main class="resume-sheet">
-
-    <!-- Header: Identity & Contact -->
-    <header class="resume-header">
-      <h1 class="applicant-name">Abinivesh M</h1>
-      <div class="target-role">SOFTWARE DEVELOPMENT ENGINEER | AI PRODUCT ENGINEER | BACKEND &amp; INTELLIGENT SYSTEMS</div>
-      <div class="credential-tagline">3× Hackathon Winner (PromptWars 2026 Winner) · 2× IIT Finalist (IIT Madras &amp; KGP) · HackerRank Campus Crew Leader</div>
-      <div class="contact-info">
-        <span>Coimbatore, India</span>
-        <span class="sep">·</span>
-        <a href="tel:+917708463449">+91 77084 63449</a>
-        <span class="sep">·</span>
-        <a href="mailto:abinivesh.1203@gmail.com">abinivesh.1203@gmail.com</a>
-        <span class="sep">·</span>
-        <a href="https://github.com/abinivesh-m" target="_blank" rel="noreferrer">github.com/abinivesh-m</a>
-        <span class="sep">·</span>
-        <a href="https://linkedin.com/in/abinivesh-m-883052380" target="_blank" rel="noreferrer">linkedin.com/in/abinivesh-m</a>
-        <span class="sep">·</span>
-        <a href="https://abinivesh-m.github.io" target="_blank" rel="noreferrer">abinivesh-m.github.io</a>
+    <section id="education">
+      <h2>Education</h2>
+      <div class="line">
+        <h3>Sri Krishna College of Engineering and Technology (SKCET)</h3>
+        <span class="meta">Expected Aug 2029</span>
       </div>
-    </header>
-
-    <!-- Education Section -->
-    <section aria-labelledby="section-education">
-      <h2 id="section-education" class="section-heading">Education</h2>
-      <div class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">Sri Krishna College of Engineering and Technology (SKCET)</span>, Coimbatore, Tamil Nadu</div>
-          <div class="meta-date">Aug 2025 – Aug 2029 (Expected)</div>
-        </div>
-        <div class="row-flex">
-          <div class="italic-subtitle">Bachelor of Engineering (B.E.) — Electronics &amp; Communication Engineering</div>
-          <div class="bold-title">CGPA: 9.1 / 10.0 (Current)</div>
-        </div>
-        <div style="font-size: 7.9pt; color: #475569; margin-top: 0.5px;">
-          <span class="bold-title">Coursework:</span> Data Structures &amp; Algorithms · Object-Oriented Design · Relational Database Design · Operating Systems · Computer Networks
-        </div>
-      </div>
+      <p>Bachelor of Engineering in Electronics and Communication Engineering | <strong>CGPA: 9.1/10</strong></p>
+      <p><strong>Coursework:</strong> Data Structures and Algorithms, Object-Oriented Design, Operating Systems, Databases</p>
     </section>
 
-    <!-- Technical Skills Section (Logically Categorized & Defensible) -->
-    <section aria-labelledby="section-skills">
-      <h2 id="section-skills" class="section-heading">Technical Skills</h2>
-      <div class="skills-block">
-        <div class="skill-line">
-          <span class="skill-type">Languages &amp; Web:</span>
-          <span class="skill-items">Python, SQL, HTML5, CSS3, Streamlit</span>
-        </div>
-        <div class="skill-line">
-          <span class="skill-type">Backend &amp; Databases:</span>
-          <span class="skill-items">FastAPI (Async APIs), REST API Design, PostgreSQL, SQLite, DynamoDB</span>
-        </div>
-        <div class="skill-line">
-          <span class="skill-type">AI, LLMs &amp; Vision:</span>
-          <span class="skill-items">Google Gemini API, Amazon Bedrock, Groq, Tavily, Prompt Engineering, Machine Learning, Computer Vision, OpenCV, YOLOv8, MediaPipe</span>
-        </div>
-        <div class="skill-line">
-          <span class="skill-type">Cloud, DevOps &amp; Tools:</span>
-          <span class="skill-items">AWS (Lambda, API Gateway, S3), Docker, Git, GitHub Actions (CI/CD), pytest (TDD), Linux CLI, Postman, Vercel</span>
-        </div>
-      </div>
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <p><strong>Languages and backend:</strong> Python, SQL, FastAPI, REST APIs, PostgreSQL, DynamoDB, SQLite</p>
+      <p><strong>Cloud and tools:</strong> AWS (Lambda, API Gateway, S3), Docker, Linux, Git, GitHub Actions, CI/CD, pytest</p>
+      <p><strong>AI and computing:</strong> PyTorch, CUDA Graphs, ONNX, OpenCV, Gemini API, Amazon Bedrock</p>
     </section>
 
-    <!-- Featured Engineering Projects Section -->
-    <section aria-labelledby="section-projects">
-      <h2 id="section-projects" class="section-heading">Featured Engineering Projects</h2>
-
-      <!-- Project 1 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">SkillNexus AI — 6-Agent Career Orchestration Platform</span></div>
-          <div class="tech-pill-list">Python · FastAPI · Google Gemini API · Docker · Cloud Run</div>
+    <section id="projects">
+      <h2>Projects</h2>
+      <article id="waterlog">
+        <div class="line">
+          <h3>Waterlog Watch <span class="meta">| Flood reporting API</span></h3>
+          <a href="https://builder.aws.com/content/3KOwALE7mzZeZ48dh80pCBmr6Ci/waterlog-watch-ai-verified-flood-alerts-on-aws">AWS Builder Center article</a>
         </div>
-        <div class="sub-meta">1st Place Winner (₹20,000) — PromptWars × RTC GDC Hackathon 2026 | <a href="https://github.com/abinivesh-m/Skillnexus-ai" target="_blank" rel="noreferrer">github.com/abinivesh-m/Skillnexus-ai</a></div>
-        <ul class="bullet-list">
-          <li>Architected a 6-agent collaborative LLM workflow (Profile, Gap, Curriculum, Resource, Assessor, Mentor) with deterministic, reproducible career-readiness scoring across six dependency-ordered stages, built on async FastAPI and Gemini API.</li>
-          <li>Added live what-if re-scoring the moment a skill is marked mastered; containerized the backend with Docker for serverless Cloud Run.</li>
+        <ul>
+          <li>Built a serverless FastAPI backend on AWS Lambda and API Gateway so residents can report floods and check whether a planned route crosses flooded areas.</li>
+          <li>Nearby searches use a DynamoDB geohash index, and time-to-live rules remove stale reports.</li>
         </ul>
       </article>
-
-      <!-- Project 2 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">edge6g — 6G Physical-Layer Benchmarking on Consumer GPUs</span></div>
-          <div class="tech-pill-list">Python · PyTorch · CUDA Graphs · Sionna</div>
+      <article id="edge6g">
+        <div class="line">
+          <h3>edge6g <span class="meta">| Open-source GPU benchmarks</span></h3>
+          <a href="https://github.com/abinivesh-m/edge6g">github.com/abinivesh-m/edge6g</a>
         </div>
-        <div class="sub-meta">Open Source · Apache-2.0 | <a href="https://github.com/abinivesh-m/edge6g" target="_blank" rel="noreferrer">github.com/abinivesh-m/edge6g</a></div>
-        <ul class="bullet-list">
-          <li>Measures NMSE, latency, and peak VRAM for LS/MMSE/neural MIMO-OFDM estimators in one reproducible row, on CPU and consumer CUDA in fp32/fp16, eager + CUDA-graph; measured ~2.5–3× graph speedups, fp16 memory halving on an RTX 3050, plus 3GPP CDL via NVIDIA Sionna.</li>
+        <ul>
+          <li>Benchmarked wireless channel estimators in PyTorch, tracking error, latency and peak GPU memory.</li>
+          <li>On an idle NVIDIA RTX 3050 laptop GPU, CUDA Graphs sped up inference by about 2.5x in FP32 and 3x in FP16 compared with eager execution.</li>
         </ul>
       </article>
-
-      <!-- Project 3 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">NexusShield — AI Scam Detection Engine</span></div>
-          <div class="tech-pill-list">Python · FastAPI · PostgreSQL · Google Gemini API · pytest · HMAC-SHA256</div>
+      <article id="nexus">
+        <div class="line">
+          <h3>NexusShield <span class="meta">| Job offer verification</span></h3>
+          <a href="https://github.com/abinivesh-m/Nexus-Shield">github.com/abinivesh-m/Nexus-Shield</a>
         </div>
-        <div class="sub-meta">38/38 Passing pytest CI/CD Tests | Google DeepMind × Cloud Buildathon | <a href="https://github.com/abinivesh-m/Nexus-Shield" target="_blank" rel="noreferrer">github.com/abinivesh-m/Nexus-Shield</a></div>
-        <ul class="bullet-list">
-          <li>Built a pipeline that checks employer domains, scores job and internship offers for fraud risk and uses Gemini to explain red flags.</li>
-          <li>Designed the PostgreSQL schema and tamper-evident HMAC-SHA256 verification receipts. All 38 tests passed in GitHub Actions.</li>
-        </ul>
-      </article>
-
-      <!-- Project 4 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">TrackX — City-Wide ANPR Vehicle Intelligence</span></div>
-          <div class="tech-pill-list">Python · OpenCV · YOLO / ONNX · FastAPI · React</div>
-        </div>
-        <div class="sub-meta">Smart India Hackathon 2026 BEL Problem (Top 50 of 750 Teams, Team Leader) | <a href="https://github.com/abinivesh-m/TrackX" target="_blank" rel="noreferrer">github.com/abinivesh-m/TrackX</a></div>
-        <ul class="bullet-list">
-          <li>Matched vehicles across CCTV feeds using plate OCR, visual features and timestamps in a re-identification pipeline (TRL 4–5).</li>
-          <li>Led a team of four and served real-time vehicle trajectories from FastAPI to a React dashboard for the SIH internal round.</li>
-        </ul>
-      </article>
-
-      <!-- Project 5 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">RoadSOS — Driver Safety &amp; Emergency Response</span></div>
-          <div class="tech-pill-list">Python · YOLOv8 · MediaPipe · Streamlit · GPS</div>
-        </div>
-        <div class="sub-meta">BIMSTEC AI Road Safety Hackathon, IIT Madras — Top 5 of 20 finalists (21,000+ registrations) | <a href="https://github.com/abinivesh-m/RoadSOS-AI" target="_blank" rel="noreferrer">github.com/abinivesh-m/RoadSOS-AI</a></div>
-        <ul class="bullet-list">
-          <li>Detected phone use with YOLOv8 and driver drowsiness with MediaPipe eye aspect ratios.</li>
-          <li>Built automatic SOS alerts with GPS coordinates and a 15-second window for drivers to cancel false alarms.</li>
+        <ul>
+          <li>Engineered a FastAPI service that checks employer domains, scores job offers for fraud risk and explains warning signs with Gemini. The backend includes 38 tests.</li>
+          <li>Designed the PostgreSQL schema and HMAC-SHA256 receipts so users can detect tampering.</li>
         </ul>
       </article>
     </section>
 
-    <!-- Work Experience & Leadership Section -->
-    <section aria-labelledby="section-experience">
-      <h2 id="section-experience" class="section-heading">Work Experience &amp; Leadership</h2>
-
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">Founder &amp; Student Coordinator — TechCloud</span> | Sri Krishna College of Engineering and Technology</div>
-          <div class="meta-date">2026 – Present</div>
+    <section id="experience">
+      <h2>Experience</h2>
+      <article>
+        <div class="line">
+          <h3>Embedded Systems Intern (Virtual) <span class="meta">| SYNKOC IT Services</span></h3>
+          <span class="meta">Oct 2026 – Nov 2026</span>
         </div>
-        <ul class="bullet-list">
-          <li>Founded a faculty-approved technical club and led its first hackathon, <strong>AquaHack 2.0</strong>, with <strong>133 participants across 37 teams</strong>.</li>
-          <li>Built and deployed the event website, evaluation dashboard and personalised results portal.</li>
-          <li>Managed HackerRank assessments, participant communications and selection of <strong>17 finalist teams across two tracks</strong>.</li>
-          <li>Wrote the club constitution, operating guidelines and annual activity plan.</li>
+        <ul>
+          <li>Independently built an IoT capstone for electric vehicle monitoring and theft prevention.</li>
         </ul>
       </article>
-
-      <!-- Leadership 1 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">HackerRank Campus Crew Leader</span> — SKCET</div>
-          <div class="meta-date">Nov 2026 – Present | Coimbatore, India</div>
+      <article>
+        <div class="line">
+          <h3>Software Engineering Intern <span class="meta">| Thiranex</span></h3>
+          <span class="meta">May 2026 – Jun 2026</span>
         </div>
-        <ul class="bullet-list">
-          <li>Lead a 500+ peer campus developer community; authored and ran <strong>"Mission 404"</strong>, a 6-problem contest opened across departments, and coach students in Python and algorithmic problem solving.</li>
-        </ul>
-      </article>
-
-      <!-- Leadership 2 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">Hackathon Team Lead</span> — National Competitions</div>
-          <div class="meta-date">Aug 2025 – Present</div>
-        </div>
-        <ul class="bullet-list">
-          <li>Led student teams to first place at PromptWars and the top five at BIMSTEC. Scoped each project, assigned tasks and delivered the final pitches.</li>
-        </ul>
-      </article>
-
-      <!-- Leadership 3 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">Class Representative</span> — Dept. of ECE, SKCET</div>
-          <div class="meta-date">Aug 2025 – Present | Coimbatore, India</div>
-        </div>
-        <ul class="bullet-list">
-          <li>Elected by 60+ engineering peers; coordinate academic deliverables and department technical symposium scheduling with senior faculty, owning the student-to-faculty communication channel for the cohort.</li>
-        </ul>
-      </article>
-
-      <!-- Experience 1 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">Embedded Systems Intern (Virtual)</span> — SYNKOC IT Services, Bangalore</div>
-          <div class="meta-date">Oct 2026 – Nov 2026 | Remote</div>
-        </div>
-        <ul class="bullet-list">
-          <li>Completed a 1-month embedded systems program via the AICTE Internship Portal and independently built the capstone <strong>Smart EV Monitoring &amp; Anti-Theft System using IoT</strong>, approved by a SYNKOC instructor; certificate SYNKOC-IC-2026-072 and LOR verifiable at synkoc.com.</li>
-        </ul>
-      </article>
-
-      <!-- Experience 2 -->
-      <article class="entry">
-        <div class="row-flex">
-          <div><span class="bold-title">Software Engineering Intern</span> — Thiranex</div>
-          <div class="meta-date">May 2026 – Jun 2026 | Remote</div>
-        </div>
-        <ul class="bullet-list">
-          <li>Shipped responsive full-stack features under senior-engineer code review, and automated lint and test gates in GitHub Actions CI/CD so every merge ran the same checks.</li>
+        <ul>
+          <li>Automated linting and tests in GitHub Actions so every merge ran the same checks. Shipped full-stack features reviewed by senior engineers.</li>
         </ul>
       </article>
     </section>
 
-    <!-- Competitive Programming & Honors Section -->
-    <section aria-labelledby="section-honors">
-      <h2 id="section-honors" class="section-heading">Certifications, Competitive Programming &amp; Honors</h2>
-      <ul class="bullet-list">
-        <li><span class="bold-title">AMD ROCm™ Certified Associate</span> — AMD AI Academy · 25 Dec 2026 – 25 Dec 2028 · Exam: 100% on first attempt · <a href="https://www.credly.com/badges/00af61d2-f823-4130-83f8-97647a0c40bd/public_url" target="_blank" rel="noreferrer">Verify on Credly</a></li>
-        <li><span class="bold-title">Other certifications:</span> HackerRank Software Engineer Intern (6B083196A958) · AI For Everyone (DeepLearning.AI) · eSim (IIT Bombay/SINE, 85.71%).</li>
-        <li><span class="bold-title">LeetCode:</span> 211 problems solved · Contest rating: <span class="bold-title">1,760</span> · Acceptance rate: 80.79% · <a href="https://leetcode.com/u/Abinivesh__M/" target="_blank" rel="noreferrer">leetcode.com/u/Abinivesh__M/</a></li>
-        <li><span class="bold-title">Hackathons:</span> 1st, PromptWars (₹20,000) · Top 5, BIMSTEC (IIT Madras) · 4th, ChurnZero (IIT Kharagpur) · Top 50 of 750, SIH (SKCET).</li>
-        <li><span class="bold-title">NVIDIA 6G Developer Program:</span> approved developer — AI Aerial (CUDA-accelerated RAN, 6G research), 2026.</li>
-      </ul>
+    <section id="leadership">
+      <h2>Leadership</h2>
+      <article>
+        <div class="line">
+          <h3>Founder &amp; Student Coordinator <span class="meta">| TechCloud, SKCET</span></h3>
+          <span class="meta">2026 – Present</span>
+        </div>
+        <ul>
+          <li>Founded a faculty-approved technical club and led AquaHack 2.0 for 133 participants across 37 teams.</li>
+          <li>Built and deployed the event website, judging dashboard and personalised results portal.</li>
+          <li>Managed HackerRank assessments and selection of 17 finalist teams across two tracks.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="line">
+          <h3>Campus Crew Leader <span class="meta">| HackerRank, SKCET</span></h3>
+          <span class="meta">Nov 2026 – Present</span>
+        </div>
+        <ul>
+          <li>Lead a campus developer community of 500+ peers. Authored and ran Mission 404, a six-problem programming contest across departments.</li>
+        </ul>
+      </article>
     </section>
 
-    <!-- Footer: Auto-Updating Last-Updated Date & Languages -->
-    <footer class="resume-footer">
-      <span>Languages: English (Professional), Tamil (Native)</span>
-      <span>
-        Last Updated: 
-        <time id="last-updated" datetime="2026-12-25">25 December 2026</time>
-      </span>
-    </footer>
-
+    <section id="awards">
+      <h2>Awards and Certifications</h2>
+      <p><strong>PromptWars 2026:</strong> Won first place (INR 20,000) for <a href="https://github.com/abinivesh-m/Skillnexus-ai">SkillNexus AI</a>, a six-agent career planning tool.</p>
+      <p><strong>BIMSTEC AI Road Safety Hackathon, IIT Madras:</strong> Top 5 of 20 finalists (21,000+ registrations) | <a href="https://github.com/abinivesh-m/RoadSOS-AI">RoadSOS</a></p>
+      <p><strong>LeetCode:</strong> 211 problems solved | Contest rating: 1,760 | <a href="https://leetcode.com/u/Abinivesh__M/">leetcode.com/u/Abinivesh__M/</a></p>
+      <p><strong>AMD ROCm™ Certified Associate</strong> | 25 Dec 2026 – 25 Dec 2028 | 100% on first attempt | <a href="https://www.credly.com/badges/00af61d2-f823-4130-83f8-97647a0c40bd/public_url">Verify on Credly</a></p>
+      <p><strong>NVIDIA 6G Developer Program:</strong> Approved developer, 2026</p>
+    </section>
   </main>
-
-  <!-- Automatic Dynamic Last-Updated Date Script -->
-  <script>
-    (function updateResumeTimestamp() {
-      try {
-        const timeElement = document.getElementById("last-updated");
-        if (!timeElement) return;
-        const now = new Date();
-        const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-        const day = String(now.getDate()).padStart(2, '0');
-        const monthName = months[now.getMonth()];
-        const year = now.getFullYear();
-        timeElement.textContent = day + " " + monthName + " " + year;
-        timeElement.setAttribute("datetime", now.toISOString().split("T")[0]);
-      } catch (err) {
-        console.warn("Could not set dynamic date:", err);
-      }
-    })();
-  </script>
-
 </body>
 </html>

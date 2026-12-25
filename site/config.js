@@ -15,7 +15,7 @@ window.CONFIG = {
       { value: "1st Place", label: "PromptWars RTC", sub: "₹20,000 Winner & Team Lead" },
       { value: "9.1", label: "CGPA @ SKCET", sub: "B.E. ECE (Current)" },
       { value: "3× / 2×", label: "Hackathons / IIT", sub: "Team Leader · IIT Madras & KGP" },
-      { value: "211", label: "LeetCode Solved", sub: "Rating 1,760 · 80.79% acceptance" }
+      { value: "211", label: "LeetCode Solved", sub: "Contest rating: 1,760" }
     ]
   },
 
@@ -45,9 +45,9 @@ window.CONFIG = {
       id: "nexus-shield",
       title: "NexusShield",
       tagline: "AI Scam Detection Engine",
-      award: "38/38 Passing pytest CI/CD Tests",
-      desc: "AI scam detection engine scoring offers 0–100 with Gemini API red-flag analysis, employer domain verification, and HMAC-SHA256 verification receipts. Enforced with 38/38 passing pytest CI/CD test suites.",
-      tech: ["Python", "FastAPI", "PostgreSQL", "Google Gemini API", "pytest", "HMAC-SHA256"],
+      award: "38 backend tests",
+      desc: "Checks employer domains and scores job offers for fraud risk. Gemini explains warning signs, and HMAC-SHA256 receipts let users detect tampering.",
+      tech: ["Python", "FastAPI", "PostgreSQL", "Google Gemini API", "unittest", "HMAC-SHA256"],
       github: "https://github.com/abinivesh-m/Nexus-Shield",
       live: "https://github.com/abinivesh-m/Nexus-Shield/releases/latest",
       image: "media/screenshot-nexusshield-zoomed.png"
