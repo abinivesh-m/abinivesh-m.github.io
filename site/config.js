@@ -1,16 +1,16 @@
 window.CONFIG = {
   name: "Abinivesh M",
-  role: "Software Development Engineer | AI Product Engineer | Backend & Intelligent Systems",
+  role: "Hardware & Software Engineer | Embedded Systems, Applied AI & Backend",
   location: "Coimbatore, Tamil Nadu, India",
-  status: "Open to SDE & AI Product Roles",
+  status: "Open to 2027 Internships",
   accentColor: "#ff9a4d",
   headingFont: "Anton, sans-serif",
   bodyFont: "Inter, sans-serif",
   
   about: {
     eyebrow: "01 — ABOUT ME",
-    title: "Building practical backend systems and intelligent AI solutions.",
-    paragraph: "2nd-year B.E. ECE student at SKCET with a 9.1 CGPA. I focus on building reliable backend APIs, practical AI workflows, and computer vision prototypes. 3× Hackathon Winner, 2× IIT Finalist, HackerRank Campus Crew Leader, and Class Representative.",
+    title: "Building across embedded systems, software and applied AI.",
+    paragraph: "2nd-year B.E. ECE student at SKCET with a 9.1 CGPA. I work across embedded IoT, wireless channel estimation, computer vision and backend APIs. 3× Hackathon Winner, 2× IIT Finalist, HackerRank Campus Crew Leader, and Class Representative.",
     stats: [
       { value: "1st Place", label: "PromptWars RTC", sub: "₹20,000 Winner & Team Lead" },
       { value: "9.1", label: "CGPA @ SKCET", sub: "B.E. ECE (Current)" },
@@ -56,8 +56,8 @@ window.CONFIG = {
       id: "trackx",
       title: "TrackX",
       tagline: "City-Wide ANPR Vehicle Intelligence",
-      award: "SIH 2026 BEL Problem (Top 50 of 750)",
-      desc: "City-wide ANPR vehicle tracking pipeline fusing plate OCR, vehicle appearance, and camera timestamps from CCTV video feeds. Real-time FastAPI backend served to a live React trajectory dashboard.",
+      award: "SIH 2026 · BEL Problem · Top 50 of 750 (SKCET internal round)",
+      desc: "Multi-camera ANPR vehicle tracking pipeline fusing plate OCR, vehicle appearance and camera timestamps across CCTV feeds, served through FastAPI to a React dashboard. Team Lead; Top 50 of 750 teams in SKCET’s internal Smart India Hackathon 2026 round for BEL’s problem statement.",
       tech: ["Python", "OpenCV", "YOLO", "FastAPI", "React"],
       github: "https://github.com/abinivesh-m/TrackX",
       image: "media/screenshot-trackx.png"
@@ -67,7 +67,7 @@ window.CONFIG = {
       title: "RoadSOS",
       tagline: "Driver Safety & Emergency Response",
       award: "BIMSTEC, IIT Madras — Top 5 of 20 finalists (21,000+ registrations)",
-      desc: "Real-time driver safety monitoring detecting phone distraction (YOLOv8) and drowsiness (MediaPipe EAR) with an automated GPS SOS alert pipeline and 15-second cancel timer. National Finalist at IIT Madras.",
+      desc: "Real-time driver safety monitoring detecting phone distraction (YOLOv8) and drowsiness (MediaPipe EAR) with a GPS SOS alert flow and a 15-second cancel timer for simulated crash triggers. Top 5 of 20 finalists at BIMSTEC, IIT Madras.",
       tech: ["Python", "YOLOv8", "MediaPipe", "Streamlit", "GPS"],
       github: "https://github.com/abinivesh-m/RoadSOS-AI",
       image: "media/screenshot-roadsos.png"
@@ -99,7 +99,8 @@ window.CONFIG = {
   skills: {
     "Languages & Web": ["Python", "SQL", "HTML5", "CSS3", "Streamlit"],
     "Backend & Databases": ["FastAPI (Async APIs)", "REST APIs", "PostgreSQL", "SQLite", "DynamoDB"],
-    "AI, LLMs & Vision": ["Google Gemini API", "Amazon Bedrock", "Groq", "Tavily", "Prompt Engineering", "Machine Learning", "Computer Vision", "OpenCV", "YOLOv8", "MediaPipe"],
+    "Embedded & Wireless": ["Embedded Systems (IoT)", "Wireless Channel Estimation", "NVIDIA Sionna", "eSim (IIT Bombay / SINE)"],
+    "AI, LLMs & Vision": ["PyTorch", "CUDA Graphs", "ONNX Runtime", "Google Gemini API", "Amazon Bedrock", "OpenCV", "YOLOv8", "MediaPipe", "Prompt Engineering"],
     "Cloud, DevOps & Tools": ["AWS (Lambda, API Gateway, S3)", "Docker", "Git", "GitHub Actions (CI/CD)", "pytest (TDD)", "Linux CLI", "Postman", "Vercel"]
   },
 

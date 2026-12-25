@@ -1370,6 +1370,13 @@ html, body {
   .panel-inner {
     max-width: 100% !important;
   }
+  .hero-actions {
+    flex-wrap: wrap;
+    gap: 0.7rem;
+  }
+  .hero-actions .btn {
+    padding: 0.8rem 1.1rem;
+  }
   .glass {
     padding: 2rem 1.5rem !important;
     background: linear-gradient(180deg, rgba(16, 12, 9, 0.88) 0%, rgba(0, 0, 0, 0.98) 100%) !important;

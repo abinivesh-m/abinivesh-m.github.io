@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Abinivesh M | Software Engineering Internship, 2027</title>
+  <title>Abinivesh M | Hardware &amp; Software Engineering Internships, 2027</title>
   <meta name="author" content="Abinivesh M">
-  <meta name="description" content="Abinivesh M, Electronics and Communication Engineering student at SKCET. Software engineering projects in Python, AWS, databases and GPU benchmarking.">
+  <meta name="description" content="Abinivesh M, Electronics and Communication Engineering student at SKCET. Embedded systems, wireless simulation, computer vision and backend software projects.">
   <style>
     @page { size: A4 portrait; margin: 13mm; }
     * { box-sizing: border-box; }
@@ -70,7 +70,7 @@
   </nav>
   <main>
     <h1>Abinivesh M</h1>
-    <p class="target">Software Engineering Internship | 2027</p>
+    <p class="target">Hardware &amp; Software Engineering Internships | 2027</p>
     <p class="contact">Coimbatore, India <span>|</span> <a href="tel:+917708463449">+91 77084 63449</a> <span>|</span> <a href="mailto:abinivesh.1203@gmail.com">abinivesh.1203@gmail.com</a></p>
     <p class="contact"><a href="https://github.com/abinivesh-m">github.com/abinivesh-m</a> <span>|</span> <a href="https://www.linkedin.com/in/abinivesh-m-883052380/">linkedin.com/in/abinivesh-m-883052380</a> <span>|</span> <a href="https://abinivesh-m.github.io/">abinivesh-m.github.io</a></p>
 
@@ -81,48 +81,14 @@
         <span class="meta">Expected Aug 2029</span>
       </div>
       <p>Bachelor of Engineering in Electronics and Communication Engineering | <strong>CGPA: 9.1/10</strong></p>
-      <p><strong>Coursework:</strong> Data Structures and Algorithms, Object-Oriented Design, Operating Systems, Databases</p>
+      <p><strong>eSim certification:</strong> Circuit simulation | IIT Bombay / SINE | 85.71%</p>
     </section>
 
     <section id="skills">
       <h2>Technical Skills</h2>
-      <p><strong>Languages and backend:</strong> Python, SQL, FastAPI, REST APIs, PostgreSQL, DynamoDB, SQLite</p>
-      <p><strong>Cloud and tools:</strong> AWS (Lambda, API Gateway, S3), Docker, Linux, Git, GitHub Actions, CI/CD, pytest</p>
-      <p><strong>AI and computing:</strong> PyTorch, CUDA Graphs, ONNX, OpenCV, Gemini API, Amazon Bedrock</p>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <article id="waterlog">
-        <div class="line">
-          <h3>Waterlog Watch <span class="meta">| Flood reporting API</span></h3>
-          <a href="https://builder.aws.com/content/3KOwALE7mzZeZ48dh80pCBmr6Ci/waterlog-watch-ai-verified-flood-alerts-on-aws">AWS Builder Center article</a>
-        </div>
-        <ul>
-          <li>Built a serverless FastAPI backend on AWS Lambda and API Gateway so residents can report floods and check whether a planned route crosses flooded areas.</li>
-          <li>Nearby searches use a DynamoDB geohash index, and time-to-live rules remove stale reports.</li>
-        </ul>
-      </article>
-      <article id="edge6g">
-        <div class="line">
-          <h3>edge6g <span class="meta">| Open-source GPU benchmarks</span></h3>
-          <a href="https://github.com/abinivesh-m/edge6g">github.com/abinivesh-m/edge6g</a>
-        </div>
-        <ul>
-          <li>Benchmarked wireless channel estimators in PyTorch, tracking error, latency and peak GPU memory.</li>
-          <li>On an idle NVIDIA RTX 3050 laptop GPU, CUDA Graphs sped up inference by about 2.5x in FP32 and 3x in FP16 compared with eager execution.</li>
-        </ul>
-      </article>
-      <article id="nexus">
-        <div class="line">
-          <h3>NexusShield <span class="meta">| Job offer verification</span></h3>
-          <a href="https://github.com/abinivesh-m/Nexus-Shield">github.com/abinivesh-m/Nexus-Shield</a>
-        </div>
-        <ul>
-          <li>Engineered a FastAPI service that checks employer domains, scores job offers for fraud risk and explains warning signs with Gemini. The backend includes 38 tests.</li>
-          <li>Designed the PostgreSQL schema and HMAC-SHA256 receipts so users can detect tampering.</li>
-        </ul>
-      </article>
+      <p><strong>Embedded and wireless:</strong> Internet of Things (IoT), wireless channel estimation, NVIDIA Sionna</p>
+      <p><strong>Software:</strong> Python, SQL, FastAPI, REST APIs, React, PostgreSQL, DynamoDB, AWS Lambda</p>
+      <p><strong>Computing and tools:</strong> PyTorch, CUDA Graphs, OpenCV, YOLO, Linux, Git, GitHub Actions, Docker</p>
     </section>
 
     <section id="experience">
@@ -133,7 +99,7 @@
           <span class="meta">Oct 2026 – Nov 2026</span>
         </div>
         <ul>
-          <li>Independently built an IoT capstone for electric vehicle monitoring and theft prevention.</li>
+          <li>Independently built the Smart EV Monitoring &amp; Anti-Theft System using IoT. <a href="https://abinivesh-m.github.io/media/SYNKOC-IC-2026-072-Embedded-Systems-Certificate.pdf">Internship certificate</a></li>
         </ul>
       </article>
       <article>
@@ -142,7 +108,43 @@
           <span class="meta">May 2026 – Jun 2026</span>
         </div>
         <ul>
-          <li>Automated linting and tests in GitHub Actions so every merge ran the same checks. Shipped full-stack features reviewed by senior engineers.</li>
+          <li>Automated linting and tests for every merge with GitHub Actions.</li>
+          <li>Shipped full-stack features after code reviews with senior engineers.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article id="edge6g">
+        <div class="line">
+          <h3>edge6g <span class="meta">| Wireless channel estimation</span></h3>
+          <a href="https://github.com/abinivesh-m/edge6g">github.com/abinivesh-m/edge6g</a>
+        </div>
+        <ul>
+          <li>Benchmarked wireless channel estimators in PyTorch on CPU and GPU, measuring estimation error, latency and peak memory. Separate runs used 3GPP channels via NVIDIA Sionna.</li>
+          <li>On an idle NVIDIA RTX 3050 laptop GPU, CUDA Graphs sped up inference by about 2.5x in FP32 and 3x in FP16 compared with eager execution.</li>
+        </ul>
+      </article>
+      <article id="trackx">
+        <div class="line">
+          <h3>TrackX <span class="meta">| Multi-camera vehicle tracking | Team Lead</span></h3>
+          <a href="https://github.com/abinivesh-m/TrackX">github.com/abinivesh-m/TrackX</a>
+        </div>
+        <ul>
+          <li>Built a vehicle re-identification pipeline with YOLO and OpenCV that combines licence plate OCR, vehicle appearance and timestamps to match sightings across CCTV feeds.</li>
+          <li>Served real-time matches through FastAPI to a React dashboard that maps each vehicle’s route.</li>
+          <li><strong>Smart India Hackathon 2026:</strong> Top 50 of 750 teams in SKCET’s internal round (BEL challenge).</li>
+        </ul>
+      </article>
+      <article id="waterlog">
+        <div class="line">
+          <h3>Waterlog Watch <span class="meta">| Flood reporting API</span></h3>
+          <a href="https://builder.aws.com/content/3KOwALE7mzZeZ48dh80pCBmr6Ci/waterlog-watch-ai-verified-flood-alerts-on-aws">AWS Builder Center article</a>
+        </div>
+        <ul>
+          <li>Built a serverless FastAPI backend on AWS Lambda so residents can report floods and check whether a planned route crosses flooded areas.</li>
+          <li>Nearby searches use a DynamoDB geohash index, and time-to-live rules remove stale reports.</li>
         </ul>
       </article>
     </section>
@@ -166,7 +168,7 @@
           <span class="meta">Nov 2026 – Present</span>
         </div>
         <ul>
-          <li>Lead a campus developer community of 500+ peers. Authored and ran Mission 404, a six-problem programming contest across departments.</li>
+          <li>Lead a community of 500+ peers. Authored and ran Mission 404, a six-problem coding contest.</li>
         </ul>
       </article>
     </section>
