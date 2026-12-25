@@ -15,7 +15,7 @@ window.CONFIG = {
       { value: "1st Place", label: "PromptWars RTC", sub: "₹20,000 Winner & Team Lead" },
       { value: "9.1", label: "CGPA @ SKCET", sub: "B.E. ECE (Current)" },
       { value: "3× / 2×", label: "Hackathons / IIT", sub: "Team Leader · IIT Madras & KGP" },
-      { value: "113+", label: "LeetCode Solved", sub: "Python · 81.3% Accuracy" }
+      { value: "211", label: "LeetCode Solved", sub: "Rating 1,760 · 80.79% acceptance" }
     ]
   },
 
@@ -66,7 +66,7 @@ window.CONFIG = {
       id: "roadsos",
       title: "RoadSOS",
       tagline: "Driver Safety & Emergency Response",
-      award: "National Finalist — Top 5 of 21,000+ (BIMSTEC, IIT Madras)",
+      award: "BIMSTEC, IIT Madras — Top 5 of 20 finalists (21,000+ registrations)",
       desc: "Real-time driver safety monitoring detecting phone distraction (YOLOv8) and drowsiness (MediaPipe EAR) with an automated GPS SOS alert pipeline and 15-second cancel timer. National Finalist at IIT Madras.",
       tech: ["Python", "YOLOv8", "MediaPipe", "Streamlit", "GPS"],
       github: "https://github.com/abinivesh-m/RoadSOS-AI",
@@ -108,6 +108,12 @@ window.CONFIG = {
     pdfPath: "media/resume.pdf",
     experience: [
       {
+        role: "Founder & Student Coordinator",
+        company: "TechCloud, SKCET",
+        period: "2026 – Present",
+        desc: "Founded a faculty-approved technical club and led AquaHack 2.0 for 133 participants across 37 teams. Built the event site, evaluation dashboard and personalised results portal. Managed HackerRank assessments and selection of 17 finalist teams across two tracks."
+      },
+      {
         role: "Embedded Systems Intern (Virtual)",
         company: "SYNKOC IT Services, Bangalore · AICTE",
         period: "Oct 2026 – Nov 2026",
@@ -127,7 +133,7 @@ window.CONFIG = {
         role: "Hackathon Team Lead",
         company: "National Competitions",
         period: "Aug 2025 – Present",
-        desc: "Led cross-functional student teams in national hackathons; won 1st Place at PromptWars 2026 (₹20,000) and placed Top 5 of 21,000+ at the BIMSTEC AI Road Safety Hackathon, IIT Madras."
+        desc: "Led student teams to first place at PromptWars 2026 (₹20,000) and the top 5 of 20 finalists at the BIMSTEC AI Road Safety Hackathon, IIT Madras (21,000+ registrations)."
       },
       {
         role: "Class Representative",
@@ -148,6 +154,15 @@ window.CONFIG = {
         institution: "Sri Krishna College of Engineering & Technology (SKCET), Coimbatore",
         period: "Aug 2025 – Aug 2029 (Expected)",
         details: "CGPA: 9.1 / 10.0 (Current)"
+      },
+      {
+        degree: "AMD ROCm™ Certified Associate",
+        institution: "AMD AI Academy",
+        period: "25 Dec 2026 – 25 Dec 2028",
+        details: "Scored 100% on the first attempt.",
+        verify: [
+          { label: "Verify on Credly", href: "https://www.credly.com/badges/00af61d2-f823-4130-83f8-97647a0c40bd/public_url" }
+        ]
       }
     ]
   },

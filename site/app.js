@@ -575,6 +575,11 @@
       `).join('');
     }
 
+    function verificationLinks(links) {
+      if (!links?.length) return '';
+      return `<div class="resume-verify">${links.map(v => `<a href="${v.href}" target="_blank" rel="noreferrer" class="resume-verify-link">${v.label} ↗</a>`).join('')}</div>`;
+    }
+
     // Résumé Experience
     const expContainer = document.getElementById('resume-experience');
     if (expContainer && cfg.resume && cfg.resume.experience) {
@@ -583,7 +588,7 @@
           <div class="resume-role">${e.role}</div>
           <div class="resume-meta">${e.company} · ${e.period}</div>
           <p class="resume-desc">${e.desc}</p>
-          ${e.verify ? `<div class="resume-verify">${e.verify.map(v => `<a href="${v.href}" target="_blank" rel="noreferrer" class="resume-verify-link">${v.label} ↗</a>`).join('')}</div>` : ''}
+          ${verificationLinks(e.verify)}
         </div>
       `).join('');
     }
@@ -596,6 +601,7 @@
           <div class="resume-role">${ed.degree}</div>
           <div class="resume-meta">${ed.institution} · ${ed.period}</div>
           <p class="resume-desc">${ed.details}</p>
+          ${verificationLinks(ed.verify)}
         </div>
       `).join('');
     }
@@ -618,7 +624,7 @@
         </a>
         <a href="${cfg.contact.leetcode}" target="_blank" rel="noreferrer" class="contact-pill">
           <svg class="contact-pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          <span>LeetCode / Rating 1480 (113 Solved)</span>
+          <span>LeetCode / Abinivesh__M</span>
         </a>
       `;
     }
