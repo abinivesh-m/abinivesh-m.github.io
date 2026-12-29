@@ -3,11 +3,12 @@ import { Inter } from 'next/font/google'
 import './globals.css'
 
 const inter = Inter({ subsets: ['latin'], display: 'swap' })
+const title = 'Abinivesh M | Electronics, Software & Applied AI'
+const description = 'PromptWars 2026 Winner (₹20,000) | 2× IIT Finalist | HackerRank Campus Crew'
 
 export const metadata: Metadata = {
-  title: 'Abinivesh M — AI Product Engineer & SDE',
-  description:
-    '2nd-year ECE @ SKCET. I build AI products that ship: Flutter, FastAPI, LLMs, AWS. 3× Hackathon Winner · 2× IIT Finalist.',
+  title,
+  description,
   metadataBase: new URL('https://abinivesh-m.github.io'),
   alternates: {
     canonical: 'https://abinivesh-m.github.io/',
@@ -21,14 +22,14 @@ export const metadata: Metadata = {
     google: 'MgbClSjssZzo1sgHdfjCF-eEpScsshqoe18WU4Otwnc',
   },
   openGraph: {
-    title: 'Abinivesh M — AI Product Engineer & SDE',
-    description: '3× Hackathon Winner · 2× IIT Finalist · AI Product Engineer & SDE',
+    title,
+    description,
     images: [{ url: '/assets/portrait.png', width: 1024, height: 1536 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Abinivesh M — AI Product Engineer & SDE',
-    description: '3× Hackathon Winner · 2× IIT Finalist · AI Product Engineer & SDE',
+    title,
+    description,
     images: ['/assets/portrait.png'],
   },
 }
@@ -43,12 +44,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     '@type': 'Person',
     name: 'Abinivesh M',
     url: 'https://abinivesh-m.github.io/',
-    jobTitle: 'AI Product Engineer & SDE',
+    description: 'Electronics and Communication Engineering student at SKCET, class of 2029.',
     sameAs: [
       'https://github.com/abinivesh-m',
-      'https://linkedin.com/in/abinivesh-m-883052380',
+      'https://www.linkedin.com/in/abinivesh-m-883052380/',
     ],
-    knowsAbout: ['Flutter', 'FastAPI', 'LLMs', 'AWS', 'Python', 'Dart', 'PostgreSQL'],
+    knowsAbout: ['Embedded Systems', 'IoT', 'Wireless Communications', 'FastAPI', 'AWS', 'Python', 'PostgreSQL'],
   }
 
   return (

@@ -129,6 +129,7 @@ html, body {
 }
 
 .brand-name {
+  white-space: nowrap;
   font-family: var(--font-heading);
   font-size: 1.5rem;
   letter-spacing: 0.06em;
@@ -284,6 +285,7 @@ html, body {
 }
 
 .panel.active {
+  z-index: 1;
   opacity: 1;
   visibility: visible;
   transform: translateY(0) scale(1);
@@ -383,10 +385,15 @@ html, body {
 }
 
 .hero-desc {
-  font-size: 1.05rem;
+  font-size: 1rem;
   line-height: 1.6;
-  color: var(--text-muted);
+  color: #d6cfc7;
+  text-wrap: balance;
   margin-bottom: 2rem;
+}
+
+.hero-desc span {
+  white-space: nowrap;
 }
 
 .hero-actions {
@@ -770,6 +777,7 @@ html, body {
 
 .project-award {
   position: absolute;
+  max-width: calc(100% - 20px);
   top: 10px;
   left: 10px;
   font-size: 0.7rem;
@@ -790,6 +798,7 @@ html, body {
 
 .project-top-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.7rem;
@@ -811,7 +820,7 @@ html, body {
   padding: 0.18rem 0.5rem;
   border-radius: 6px;
   border: 1px solid rgba(255, 154, 77, 0.25);
-  white-space: nowrap;
+  text-wrap: pretty;
 }
 
 .project-desc {
@@ -830,6 +839,8 @@ html, body {
 
 .project-footer {
   display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
   align-items: center;
   justify-content: space-between;
   padding-top: 0.65rem;
@@ -1053,6 +1064,8 @@ html, body {
 
 .resume-sheet-header {
   display: flex;
+  flex-wrap: wrap;
+  gap: .9rem;
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid rgba(255, 255, 255, 0.09);
@@ -1060,8 +1073,19 @@ html, body {
   margin-bottom: 2rem;
 }
 
+.resume-sheet-header .eyebrow {
+  margin-bottom: 0;
+}
+
+.resume-sheet-actions {
+  display: flex;
+  gap: .75rem;
+}
+
 .btn-download-resume {
   display: inline-flex;
+  justify-content: center;
+  min-height: 44px;
   align-items: center;
   gap: 0.6rem;
   padding: 0.7rem 1.4rem;
@@ -1071,7 +1095,7 @@ html, body {
   font-size: 0.88rem;
   font-weight: 700;
   text-decoration: none;
-  transition: all 0.25s;
+  transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
 }
 
 .btn-download-resume:hover {
@@ -1166,6 +1190,8 @@ html, body {
 
 .lc-header {
   display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
   align-items: center;
   justify-content: space-between;
   margin-bottom: 0.5rem;
@@ -1249,6 +1275,7 @@ html, body {
 .contact-pill {
   display: flex;
   align-items: center;
+  overflow-wrap: anywhere;
   gap: 1rem;
   padding: 1rem 1.4rem;
   border-radius: 16px;
@@ -1269,6 +1296,7 @@ html, body {
 }
 
 .contact-pill-icon {
+  flex-shrink: 0;
   width: 22px;
   height: 22px;
   stroke: var(--color-accent);
@@ -1349,30 +1377,55 @@ html, body {
   border-color: var(--color-accent);
 }
 
+/* Match the opening frame to the intro position used while scrolling. */
+@media (min-width: 761px) {
+  .stage-film { transform: translateX(10vw); }
+}
+
 /* Responsive Rules for Mobile */
+@media (min-width: 901px) and (max-width: 1040px) {
+  .topbar-nav { gap: 1rem; }
+  .topbar { padding-inline: 1.25rem; }
+}
+
 @media (max-width: 900px) {
   .stage-film {
     object-position: 50% 25%;
   }
   .topbar {
-    padding: 1rem 1.25rem;
+    padding: .85rem 1.25rem;
+  }
+  .topbar-left {
+    width: 100%;
+    justify-content: space-between;
+    gap: .75rem;
+  }
+  .status-pill {
+    padding: .3rem .6rem;
+    font-size: .65rem;
+    text-wrap: balance;
+  }
+  .status-pill .dot {
+    flex-shrink: 0;
   }
   .topbar-nav {
     display: none;
   }
   .hero-heading {
-    font-size: 3.8rem;
+    font-size: min(16vw, 3.8rem);
   }
   .panel {
-    padding: 5rem 1.25rem 2.5rem;
-    align-items: flex-end;
+    padding: 5rem 1.25rem 1.25rem;
   }
   .panel-inner {
     max-width: 100% !important;
+    max-height: 100%;
+    overflow-y: auto;
   }
   .hero-actions {
     flex-wrap: wrap;
     gap: 0.7rem;
+    margin-bottom: 1.75rem;
   }
   .hero-actions .btn {
     padding: 0.8rem 1.1rem;
@@ -1382,7 +1435,7 @@ html, body {
     background: linear-gradient(180deg, rgba(16, 12, 9, 0.88) 0%, rgba(0, 0, 0, 0.98) 100%) !important;
   }
   .stats-grid, .resume-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .projects-deck {
     grid-template-columns: 1fr;
@@ -1390,4 +1443,42 @@ html, body {
   .contact-frame-wrapper {
     display: none;
   }
+}
+
+@media (max-width: 620px) {
+  .brand-name { font-size: 1.25rem; }
+  .intro-inner { margin-bottom: 3vh; }
+  .panel-intro {
+    background: linear-gradient(transparent 14%, rgba(0,0,0,.65) 60%, #000 100%);
+  }
+  .eyebrow-pill {
+    font-size: .68rem;
+    letter-spacing: .1em;
+    margin-bottom: 1rem;
+    text-wrap: balance;
+  }
+  .hero-role { font-size: 1rem; letter-spacing: .02em; }
+  .hero-desc { font-size: .92rem; margin-bottom: 1.25rem; }
+  .hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 1.25rem;
+  }
+  .hero-actions .btn {
+    min-height: 44px;
+    font-size: .875rem;
+    padding: .75rem .25rem;
+  }
+  .hero-actions .btn-primary { grid-column: 1 / -1; }
+  .scroll-hint { color: var(--text-muted); font-size: .7rem; }
+  .project-links, .project-nav-buttons { flex-wrap: wrap; gap: .5rem; }
+  .project-btn { padding-inline: .5rem; min-height: 40px; }
+  .spotlight-card .project-body { padding: .9rem; }
+  .project-top-row { gap: .35rem; margin-bottom: .65rem; }
+  .resume-sheet { padding: 1.25rem 1rem; }
+  .resume-sheet-header { margin-bottom: 1.25rem; padding-bottom: 1rem; }
+  .resume-sheet-actions { width: 100%; gap: .6rem; }
+  .btn-download-resume { flex: 1; padding-inline: .35rem; gap: .35rem; }
+  .resume-card { padding: 1rem; }
+  .contact-pill { font-size: .86rem; gap: .55rem; padding: .9rem .65rem; }
 }

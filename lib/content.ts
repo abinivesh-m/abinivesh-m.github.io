@@ -1,8 +1,8 @@
 export const stats = [
-  { label: 'LeetCode Solved', value: '113', sub: '39 Easy · 59 Medium · 15 Hard' },
-  { label: 'Contest Rating', value: '1480', sub: 'Beats 69–77% of users' },
-  { label: 'Hackathons Won', value: '3×', sub: 'PromptWars, FlowZint, Product Space' },
-  { label: 'IIT Finals', value: '2×', sub: 'BIMSTEC · ChurnZero' },
+  { label: 'CGPA at SKCET', value: '9.1/10', sub: 'B.E. ECE · Class of 2029' },
+  { label: 'Internships', value: '2', sub: 'Embedded systems & software' },
+  { label: 'Featured projects', value: '7', sub: 'Source code on GitHub' },
+  { label: 'AquaHack 2.0', value: '133', sub: 'Participants across 37 teams' },
 ] as const
 
 export const projects = [
@@ -11,11 +11,11 @@ export const projects = [
     name: 'NexusShield',
     tagline: 'AI Scam Detection Engine',
     description:
-      'AI-powered scam detection system scoring internship and job offers from 0–100 with red-flag explanations and employer-domain verification. Flutter + FastAPI + PostgreSQL on Vercel, HMAC-SHA256 signed public revocable receipts, and 38 backend tests with CI/CD.',
+      'Checks employer domains and scores job offers for fraud risk. Gemini explains warning signs, and HMAC-SHA256 receipts let users detect tampering.',
     tech: ['Flutter', 'FastAPI', 'PostgreSQL', 'Google Gemini', 'HMAC-SHA256', 'Vercel'],
     live: 'https://github.com/abinivesh-m/Nexus-Shield/releases/latest',
     github: 'https://github.com/abinivesh-m/Nexus-Shield',
-    impact: '38 backend tests · CI/CD deployed · Privacy-first hashed + redacted storage',
+    impact: '38 backend tests',
     image: '/assets/screenshot-nexus.png',
   },
   {
@@ -23,11 +23,11 @@ export const projects = [
     name: 'SkillNexus AI',
     tagline: '6-Agent Career Orchestration Platform',
     description:
-      'Six-agent LLM swarm (Profile, Gap, Curriculum, Resource, Assessor, Mentor) with deterministic weighted readiness scoring and DAG-based prerequisite sequencing. Won 1st place (₹20,000) at PromptWars × RTC GDC Hackathon 2026.',
+      'Students choose a target role and see which skills to learn next. The FastAPI backend recalculates readiness scores as students master new skills.',
     tech: ['Python', 'FastAPI', 'LLM Agents', 'Docker', 'Cloud Run'],
-    live: 'https://skillnexus-ai.vercel.app',
+    live: 'https://skillnexus-ai.vercel.app/',
     github: 'https://github.com/abinivesh-m/Skillnexus-ai',
-    impact: '1st place ₹20,000 · 6-agent swarm · <1 MB production build',
+    impact: 'Team Lead · Six AI agents',
     image: '/assets/screenshot-skillnexus.png',
   },
   {
@@ -35,10 +35,10 @@ export const projects = [
     name: 'TrackX',
     tagline: 'City-Wide ANPR Vehicle Intelligence',
     description:
-      'ANPR vehicle tracking pipeline fusing plate text, vehicle appearance, geolocation, and time from existing CCTV infrastructure. Smart India Hackathon 2026 (BEL problem statement, TRL 4–5). ONNX detection model with FastAPI inference and React dashboard.',
+      'Combines plate OCR, vehicle appearance and timestamps to match sightings across CCTV feeds. A FastAPI backend serves the results to a React dashboard.',
     tech: ['Python', 'OpenCV', 'ONNX', 'FastAPI', 'React', 'SIH 2026'],
     github: 'https://github.com/abinivesh-m/TrackX',
-    impact: 'Top 50 of 750 teams SIH 2026 · Team Leader · Real-time inference pipeline',
+    impact: 'Team Lead · BEL challenge SIH26127',
     image: '/assets/screenshot-trackx.png',
   },
   {
@@ -46,10 +46,10 @@ export const projects = [
     name: 'RoadSOS',
     tagline: 'Driver Monitoring & Emergency Response',
     description:
-      'Real-time driver monitoring detecting phone usage (YOLOv8) and drowsiness (MediaPipe Eye Aspect Ratio) with automated SOS countdown and GPS alerting. National finalist at BIMSTEC AI Road Safety Hackathon 2026 (IIT Madras), 15,000+ registrations.',
+      'The prototype detects phone use with YOLOv8 and tracks eye closure with MediaPipe. A simulated crash starts a 15-second countdown so the driver can cancel a GPS-based SOS.',
     tech: ['Python', 'YOLOv8', 'MediaPipe', 'Streamlit'],
     github: 'https://github.com/abinivesh-m/RoadSOS-AI',
-    impact: 'National Finalist IIT Madras · Risk scoring engine · SOS countdown pipeline',
+    impact: 'Driver monitoring · GPS alerts',
     image: '/assets/screenshot-trackx.png',
   },
   {
@@ -92,20 +92,34 @@ export const projects = [
 
 export const experience = [
   {
-    role: 'Software Engineering Intern (Full Stack)',
+    role: 'Embedded Systems Intern',
+    company: 'SYNKOC IT Services',
+    type: 'Virtual',
+    period: 'Oct 2026 – Nov 2026',
+    description: 'Independently built the Smart EV Monitoring & Anti-Theft System using IoT during an internship through the AICTE Internship Portal.',
+  },
+  {
+    role: 'Software Engineering Intern',
     company: 'Thiranex',
     type: 'Remote',
     period: 'May 2026 – Jun 2026',
     description:
-      'Full-stack software engineering internship building practice projects under senior mentorship with code review and CI/CD feedback loops.',
+      'Shipped responsive full-stack features after code reviews with senior engineers. Automated lint checks and tests on every merge with GitHub Actions.',
+  },
+  {
+    role: 'Founder & Student Coordinator',
+    company: 'TechCloud, SKCET',
+    type: 'Student club',
+    period: '2026 – Present',
+    description: 'Led AquaHack 2.0, built the judging dashboard and results portal, and managed assessments to select 17 finalist teams across two tracks.',
   },
   {
     role: 'HackerRank Campus Crew',
     company: 'SKCET',
-    type: 'Remote',
+    type: 'Student community',
     period: 'Nov 2026 – Present',
     description:
-      "Led HackerRank Campus Crew community at SKCET; designed and executed 'Mission 404,' a 6-problem coding contest with cross-department student participation.",
+      'Lead a coding community of 500+ peers. Authored and ran Mission 404, a six-problem contest open to students across departments.',
   },
   {
     role: 'Campus Ambassador',
@@ -127,15 +141,14 @@ export const experience = [
     company: 'SKCET – B.E. ECE',
     type: 'On Campus',
     period: 'Aug 2025 – Present',
-    description: 'Class representative for B.E. ECE batch; liaison between faculty and students, coordinating academic activities.',
+    description: 'Elected by 60+ engineering peers. Coordinate academic deadlines and technical events with faculty.',
   },
 ] as const
 
 export const achievements = [
-  '1st place — PromptWars × RTC GDC Hackathon 2026 (₹20,000)',
-  'National Finalist — BIMSTEC AI National Road Safety Hackathon 2026 (IIT Madras; 15,000+ registrations)',
-  '4th place — ChurnZero 2026, IIT Kharagpur',
-  'Top 50 of 750 teams — Smart India Hackathon 2026 internal round, SKCET (Team Leader)',
+  'BIMSTEC AI Road Safety Hackathon, IIT Madras: Top 5 of 20 finalists (21,000+ registrations).',
+  'ChurnZero 26, IIT Kharagpur: 4th place with Team NexusAI.',
+  'Smart India Hackathon 2026: Top 50 of 750 teams in SKCET’s internal round (BEL challenge SIH26127).',
   'Rank 8 — Season 2, National Cloud & AI Innovation Challenge (3SVK; 3.4K+ participants)',
   'Finalist — IEEE SmartAIthon 2026 (IEEE Smart Cities AI Hackathon, Karpagam College)',
   'Finalist — CodeSprint: One Shot Challenge (Oriental College of Technology, Bhopal)',
@@ -151,7 +164,8 @@ export const certifications = [
 ] as const
 
 export const skills = {
-  languages: ['Python', 'Dart', 'C++', 'SQL', 'JavaScript'],
+  languages: ['Python', 'SQL', 'HTML', 'CSS'],
+  electronics: ['Embedded systems', 'IoT', 'Circuit simulation (eSim)', 'Wireless channel estimation', 'NVIDIA Sionna'],
   backend: ['FastAPI', 'REST APIs', 'SQLAlchemy', 'Pydantic', 'PostgreSQL', 'SQLite', 'DynamoDB', 'JWT', 'bcrypt', 'HMAC-SHA256', 'rate limiting', 'CORS'],
   ai: ['Google Gemini API', 'LLM integration', 'prompt engineering', 'agentic workflows', 'scikit-learn', 'ONNX', 'YOLO', 'MediaPipe', 'NVIDIA Nemotron 3', 'Amazon Bedrock', 'Groq', 'Tavily'],
   mobile: ['Flutter (Dart)'],
@@ -159,12 +173,7 @@ export const skills = {
 } as const
 
 export const leetcode = {
-  solved: 113,
-  easy: 39,
-  medium: 59,
-  hard: 15,
-  acceptance: '81.29%',
-  rating: 1480,
-  beats: '69–77%',
+  solved: 211,
+  rating: '1,760',
   url: 'https://leetcode.com/u/Abinivesh__M/',
 } as const

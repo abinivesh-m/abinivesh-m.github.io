@@ -26,12 +26,10 @@ export default function Home() {
             About
           </p>
           <h2 className="mb-6 text-4xl font-black tracking-tight text-white md:text-6xl">
-            I build AI products that ship.
+            Abinivesh M
           </h2>
           <p className="text-lg leading-8 text-slate-200">
-            I am a 2nd-year ECE student at SKCET, Coimbatore. I have shipped 7 products end-to-end with
-            Flutter, FastAPI, LLMs, and AWS — from scam detection to multi-agent career guidance and
-            ANPR vehicle tracking. 3× Hackathon Winner. 2× IIT Finalist. HackerRank Campus Crew.
+            PromptWars 2026 Winner (₹20,000) | 2× IIT Finalist | HackerRank Campus Crew
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {stats.map((stat) => (
@@ -65,7 +63,7 @@ export default function Home() {
                 Experience
               </p>
               <h2 className="mb-8 text-4xl font-black tracking-tight text-white md:text-5xl">
-                Building in public
+                Internships and leadership
               </h2>
               <div className="space-y-6">
                 {experience.map((item) => (
@@ -120,7 +118,7 @@ export default function Home() {
             Achievements
           </p>
           <h2 className="mb-8 text-4xl font-black tracking-tight text-white md:text-5xl">
-            Proof of execution
+            Competition results
           </h2>
           <div className="grid gap-4 md:grid-cols-2">
             {achievements.map((achievement) => (
@@ -137,8 +135,7 @@ export default function Home() {
               LeetCode
             </p>
             <p className="mt-2 text-slate-200">
-              {leetcode.solved} solved · {leetcode.easy} Easy · {leetcode.medium} Medium · {leetcode.hard} Hard ·{' '}
-              {leetcode.acceptance} acceptance · Rating {leetcode.rating} (beats {leetcode.beats})
+              {leetcode.solved} problems solved · Contest rating: {leetcode.rating}
             </p>
             <a
               href={leetcode.url}
@@ -161,7 +158,7 @@ export default function Home() {
             Let's build something.
           </h2>
           <p className="mb-8 text-lg text-slate-200">
-            Open to SDE and AI engineering roles. Based in Namakkal, Tamil Nadu.
+            I’m open to work and internships in embedded systems, wireless communications, software development and applied AI.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
@@ -172,12 +169,19 @@ export default function Home() {
               Email Me
             </a>
             <a
-              href="/resume.pdf"
-              download
+              href="https://abinivesh-m.github.io/media/resume-hardware.pdf"
               className="inline-flex items-center gap-2 rounded-xl border border-slate-500 px-6 py-3 font-semibold text-slate-100 transition hover:bg-slate-800"
             >
               <FileText size={18} />
-              Download Resume
+              Hardware résumé (PDF)
+            </a>
+            <a
+              href="/resume.pdf"
+              download="Abinivesh_M_Software.pdf"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-500 px-6 py-3 font-semibold text-slate-100 transition hover:bg-slate-800"
+            >
+              <FileText size={18} />
+              Software résumé (PDF)
             </a>
             <a
               href="https://github.com/abinivesh-m"
@@ -189,7 +193,7 @@ export default function Home() {
               GitHub
             </a>
             <a
-              href="https://linkedin.com/in/abinivesh-m-883052380"
+              href="https://www.linkedin.com/in/abinivesh-m-883052380/"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-xl border border-slate-500 px-6 py-3 font-semibold text-slate-100 transition hover:bg-slate-800"
