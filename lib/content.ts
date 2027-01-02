@@ -173,7 +173,10 @@ export const skills = {
 } as const
 
 export const leetcode = {
-  solved: 211,
-  rating: '1,760',
+  badge: 'Knight',
+  rating: '1,964',
+  topPercent: '3.25%',
+  solved: 224,
+  hard: 39,
   url: 'https://leetcode.com/u/Abinivesh__M/',
 } as const

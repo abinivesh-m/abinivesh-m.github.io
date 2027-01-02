@@ -132,10 +132,10 @@ export default function Home() {
           </div>
           <div className="mt-8 rounded-2xl border border-slate-700 bg-slate-900/60 p-5">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-              LeetCode
+              LeetCode {leetcode.badge}
             </p>
             <p className="mt-2 text-slate-200">
-              {leetcode.solved} problems solved · Contest rating: {leetcode.rating}
+              Contest rating: {leetcode.rating} (Top {leetcode.topPercent}) · {leetcode.solved} problems solved ({leetcode.hard} Hard)
             </p>
             <a
               href={leetcode.url}

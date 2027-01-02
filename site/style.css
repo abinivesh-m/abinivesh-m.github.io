@@ -1217,6 +1217,7 @@ html, body {
 
 .lc-stats {
   font-size: 0.85rem;
+  line-height: 1.5;
   color: #d1cbc3;
 }
 
@@ -1480,5 +1481,6 @@ html, body {
   .resume-sheet-actions { width: 100%; gap: .6rem; }
   .btn-download-resume { flex: 1; padding-inline: .35rem; gap: .35rem; }
   .resume-card { padding: 1rem; }
+  .leetcode-highlight { padding: 1rem .75rem; }
   .contact-pill { font-size: .86rem; gap: .55rem; padding: .9rem .65rem; }
 }
